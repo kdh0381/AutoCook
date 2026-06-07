@@ -1,0 +1,222 @@
+.container {
+  max-width: 650px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 800;
+  color: #222;
+  letter-spacing: -0.5px;
+}
+
+.highlight {
+  color: #4CAF50;
+}
+
+.subtitle {
+  color: #666;
+  margin-top: 6px;
+  font-size: 15px;
+}
+
+.search-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 35px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 14px 18px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.search-input:focus {
+  border-color: #4CAF50;
+}
+
+.search-button {
+  padding: 14px 28px;
+  border-radius: 10px;
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.search-button:hover:not(:disabled) {
+  background-color: #45a049;
+}
+
+.search-button:disabled {
+  background-color: #a5d6a7;
+  cursor: not-allowed;
+}
+
+.status-message {
+  text-align: center;
+  padding: 40px 0;
+  color: #555;
+}
+
+.status-icon {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.error-message {
+  padding: 16px;
+  background-color: #ffebee;
+  color: #c62828;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.recipe-card {
+  background-color: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05);
+}
+
+.recipe-title {
+  font-size: 24px;
+  margin-bottom: 8px;
+  color: #1a202c;
+}
+
+.calories-badge {
+  display: inline-block;
+  background-color: #fff3e0;
+  color: #e65100;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.divider {
+  border: 0;
+  height: 1px;
+  background-color: #edf2f7;
+  margin: 25px 0;
+}
+
+.section-title {
+  font-size: 18px;
+  color: #2d3748;
+  margin-bottom: 12px;
+  margin-top: 25px;
+}
+
+.section-title:first-of-type {
+  margin-top: 0;
+}
+
+.ingredients-list, .steps-list {
+  padding-left: 20px;
+  color: #4a5568;
+}
+
+.ingredients-list li {
+  line-height: 1.7;
+}
+
+.steps-list li {
+  line-height: 1.9;
+  margin-bottom: 12px;
+}
+
+.tip-box {
+  margin-top: 25px;
+  padding: 16px;
+  background-color: #f0fdf4;
+  border-left: 4px solid #4CAF50;
+  border-radius: 0 12px 12px 0;
+}
+
+.tip-title {
+  font-weight: bold;
+  color: #166534;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.tip-content {
+  color: #1e293b;
+  font-size: 15px;
+  font-style: italic;
+}
+
+.modify-section {
+  margin-top: 25px;
+  padding-top: 25px;
+  border-top: 2px dashed #edf2f7;
+}
+
+.modify-form {
+  display: flex;
+  gap: 10px;
+}
+
+.modify-input {
+  flex: 1;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 15px;
+  outline: none;
+  background-color: #f8fafc;
+}
+
+.modify-input:focus {
+  border-color: #f59e0b;
+  background-color: #fff;
+}
+
+.modify-button {
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  background-color: #f59e0b; /* 노란색/오렌지색 계열로 차별화 */
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  white-space: nowrap;
+}
+
+.modify-button:hover:not(:disabled) {
+  background-color: #d97706;
+}
+
+.modify-button:disabled {
+  background-color: #fcd34d;
+  cursor: not-allowed;
+}
+
+.modifying-message {
+  text-align: center;
+  color: #d97706;
+  font-weight: bold;
+  margin-top: 15px;
+}
